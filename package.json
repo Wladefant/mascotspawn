@@ -1,0 +1,5 @@
+{
+  "dependencies": {
+    "@8thwall/build": "file:../../../AppData/Local/Programs/8th Wall/resources/8thwall-build.tgz"
+  }
+}
